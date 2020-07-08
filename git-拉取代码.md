@@ -10,3 +10,6 @@ idea 配置git:intellij idea-->preferences-->version control-->git
 
 git --version
 which git
+
+新建分支，提交代码
+git创建分支 右下角eventlog下方分支名称-->new branch-->creat;vcs-git-add/commintfile commit push
